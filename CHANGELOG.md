@@ -1,5 +1,27 @@
 # Changelog
 
+## [0.3.0](https://github.com/mertkayacs/jevoss/compare/v0.2.1...v0.3.0) (2026-12-25)
+
+
+### Features
+
+* **cli:** configure calibration group size and coverage levels ([#38](https://github.com/mertkayacs/jevoss/issues/38)) ([806d851](https://github.com/mertkayacs/jevoss/commit/806d851234776d3864376aa2234a3e5b905f167c))
+
+
+### Bug Fixes
+
+* **cli:** forward --limit to every built-in suite loader that accepts it ([#46](https://github.com/mertkayacs/jevoss/issues/46)) ([#50](https://github.com/mertkayacs/jevoss/issues/50)) ([e8bb392](https://github.com/mertkayacs/jevoss/commit/e8bb3921a694d233ca17aa1bec6e4ed721c40060))
+* **cli:** honor worker count in Noul and determinism probes ([#51](https://github.com/mertkayacs/jevoss/issues/51)) ([8d36d95](https://github.com/mertkayacs/jevoss/commit/8d36d950c1d444511c47ea7a3f85cd900fc49dd4))
+* **probes:** skip distractor sampling without another record ([#44](https://github.com/mertkayacs/jevoss/issues/44)) ([bb5dd58](https://github.com/mertkayacs/jevoss/commit/bb5dd58af7e2cc11cd0e93b981b4f7bbefbc52dc))
+
+
+### Documentation
+
+* add compare command to overview ([#45](https://github.com/mertkayacs/jevoss/issues/45)) ([2a91bf9](https://github.com/mertkayacs/jevoss/commit/2a91bf9928ce251350e015ae72c828c9507413e3))
+* add JevMade badge ([049488c](https://github.com/mertkayacs/jevoss/commit/049488c413386b9642f9e3c11f016e8212fe24af))
+* **contributing:** welcome big pull requests ([a8308e0](https://github.com/mertkayacs/jevoss/commit/a8308e02665fbb8c91139c6a62870e03ce5f2b38))
+* **site:** add structured data, social cards and page dates ([475c2f5](https://github.com/mertkayacs/jevoss/commit/475c2f5088b05ff90d64d47e14a5a4fea3db25e9))
+
 ## [0.2.1](https://github.com/mertkayacs/jevoss/compare/v0.2.0...v0.2.1) (2026-12-16)
 
 
